@@ -1,0 +1,342 @@
+/* Estilos Generales */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: white;
+}
+
+.logo img {
+    width: 100px; /* Reduce el tamaño del logo */
+    height: auto;
+}
+nav a:hover {
+    color: #ff5722;
+}
+.hero-main-content {
+    height: 100vh;
+    width: 100%;
+    background-image: url('../img/pcgamer.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #1a1a1a;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+/* Hero Section */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 1.5s ease-in-out;
+    background-color: #000000a4;
+}
+
+.main-text {
+    font-weight: 900;
+   
+}
+
+.main-text:nth-child(1) { 
+    padding: 0;
+    margin: 0;
+    font-size: 38px; color: #fff;
+}
+
+.main-text:nth-child(2) {
+    font-size: 48px;
+}
+
+.text-gradient {
+    color: #FFA500;
+   background: linear-gradient(to right, #FFA500, #FFFFFF);
+   -webkit-background-clip: text;
+   background-clip: text;
+   color: transparent; 
+   -webkit-text-fill-color: transparent;
+   background-size: 100%;
+   font-weight: 900 !important;
+}   
+/* Animaciones añadidas */
+
+/* Animación de entrada para la selección de PC */
+.animacion-scroll {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+}
+
+.animacion-scroll.aparecer {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Animación de tarjeta */
+.animacion-tarjeta {
+    transform: scale(0.95);
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+}
+
+.animacion-tarjeta.mostrar {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Animación de imagen */
+.animacion-imagen {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+}
+
+.animacion-imagen.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Ajustes en la sección Hero */
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 800px;
+    margin-top: 20px;
+}
+
+.hero-content p {
+    flex: 1;
+    font-size: 1.1em;
+    text-align: left;
+}
+
+.pc-flotante {
+    width: 200px;
+    height: auto;
+    animation: floatUp 3s ease-in-out infinite alternate;
+}
+
+/* Animación para la imagen flotante */
+@keyframes floatUp {
+    from {
+        transform: translateY(10px);
+    }
+    to {
+        transform: translateY(-10px);
+    }
+    
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero h1, .hero h2, .hero p, .hero button, .hero .pc-image {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin: 0;
+    font-weight: bold;
+    animation: slideUp 1s ease-in-out;
+}
+
+.hero h2 {
+    font-size: 1.8em;
+    margin: 10px 0;
+    color: #ff9800;
+    animation: slideUp 1.2s ease-in-out;
+}
+
+.hero p {
+    max-width: 700px;
+    font-size: 1.1em;
+    animation: fadeIn 1.4s ease-in-out;
+}
+
+.hero button {
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1.2em;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease;
+    animation: slideUp 1.5s ease-in-out;
+}
+
+.hero button:hover {
+    background-color: #e64a19;
+    transform: scale(1.05);
+}
+
+/* Imagen flotante de PC */
+.pc-image {
+    width: 300px;
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%) rotate(5deg);
+    animation: floatUp 3s ease-in-out infinite alternate;
+}
+/* Animaciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateX(-50%) rotate(5deg) translateY(10px);
+    }
+    to {
+        transform: translateX(-50%) rotate(5deg) translateY(-10px);
+    }
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes floatUp {
+    from { transform: translateY(10px); }
+    to { transform: translateY(-10px); }
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1a1a1a;
+    color: white;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+/* Estilos para el modal del carrito */
+.cart {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    color: #fff; /* Cambiar color de las letras a blanco */
+}
+
+.cart-modal {
+    display: none; /* Ocultar por defecto */
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #333; /* Fondo oscuro */
+    color: #fff; /* Letras blancas */
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.cart:hover .cart-modal {
+    display: block; /* Mostrar al pasar el mouse */
+}
+
+.cart-modal h2 {
+    margin-top: 0;
+    font-size: 16px;
+}
+
+.cart-modal ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cart-modal li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.cart-modal button {
+    background: #f44336;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.cart-modal button:hover {
+    background: #d32f2f;
+}
+
+#close-cart {
+    margin-top: 10px;
+    background: #f44336;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.cart-total {
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: right;
+    color: #fff;
+}

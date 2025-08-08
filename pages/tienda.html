@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda</title>
+    <link rel="stylesheet" href="../css/tienda.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="../assets/logo.png" alt="Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pre-ensamblado.html">Pre-ensamble</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="custom-pc.html">Custom PC</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login_page.html">Login</a></li>
+            </ul>
+        </nav>
+        <div class="cart">
+            🛒 <span id="cart-count">0</span>
+            <div id="cart-modal" class="cart-modal visible">
+                <h2>Carrito de Compras</h2>
+                <ul id="cart-items"></ul>
+                <p id="cart-total" class="cart-total">Total: $0.00</p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="filtros" class="filtros">
+            <div class="filtro">
+                <label for="filtro-disponibilidad">Filtrar por disponibilidad:</label>
+                <select id="filtro-disponibilidad">
+                    <option value="todos">Todos</option>
+                    <option value="disponible">Disponible</option>
+                    <option value="no-disponible">No disponible</option>
+                </select>
+                <label for="filtro-tipo">Filtrar por tipo de artículo:</label>
+                <select id="filtro-tipo">
+                    <option value="todos">Todos</option>
+                    <option value="pc-gamer">PC Gamer</option>
+                    <option value="teclados">Teclados</option>
+                    <option value="mouse">Mouse</option>
+                    <option value="monitores">Monitores</option>
+                    <option value="pc-oficina">PC de Oficina</option>
+                    <option value="escritorios">Escritorios</option>
+                    <option value="accesorios">Accesorios</option>
+                </select>
+            </div>
+        </section>
+        <section id="productos" class="productos">
+            <div class="producto" data-tipo="pc-gamer" data-disponibilidad="disponible">
+                <img src="../assets/pc gamer1.webp" alt="PC Gamer">
+                <h3>PC Gamer</h3>
+                <p>Descripción del producto.</p>
+                <p class="precio">$1,200.00</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="teclados" data-disponibilidad="disponible">
+                <img src="../assets/Teclado.webp" alt="Teclado">
+                <h3>Teclado Mecánico</h3>
+                <p>Descripción del producto.</p>
+                <p class="precio">$100.00</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="teclados" data-disponibilidad="disponible">
+                <img src="../assets/Teclado_Redragon.webp" alt="Teclado">
+                <h3>Teclado Mecánico</h3>
+                <p>Descripción del producto.</p>
+                <p class="precio">$100.00</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="mouse" data-disponibilidad="no-disponible">
+                <img src="../assets/mouse_aula.webp" alt="Mouse">
+                <h3>Mouse Gamer</h3>
+                <p>Descripción del producto.</p>
+                <p class="precio">$50.00</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="mouse" data-disponibilidad="no-disponible">
+                <img src="../assets/Mouse_logitech.png" alt="Mouse">
+                <h3>Mouse Gamer</h3>
+                <p>Descripción del producto.</p>
+                <p class="precio">$50.00</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="monitores" data-disponibilidad="disponible">
+                <img src="../assets/Monitor_Krom.jpeg" alt="Monitor">
+                <h3>Monitor 24"</h3>
+                <p>Descripción del producto.</p>
+                <p class="precio">$300.00</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="pc-oficina" data-disponibilidad="disponible">
+                <img src="../assets/PC_DELL.webp" alt="PC de Oficina">
+                <h3>PC de Oficina</h3>
+                <p>Descripción del producto.</p>
+                <p class="precio">$800.00</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="escritorios" data-disponibilidad="disponible">
+                <img src="../assets/Escritorio_L.jpg" alt="Escritorio">
+                <h3>Escritorio de Oficina</h3>
+                <p>Descripción del producto.</p>
+                <p class="precio">$150.00</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="accesorios" data-disponibilidad="disponible">
+                <img src="../assets/Auriculares.jpg" alt="Accesorio">
+                <h3>Accesorio Gamer</h3>
+                <p>Descripción del producto.</p>
+                <p class="precio">$20.00</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div> 
+            <div class="producto" data-tipo="pc-gamer" data-disponibilidad="disponible">
+                <img src="../assets/pc gamer2.webp" alt="AOACE Gaming PC">
+                <h3>AOACE Gaming PC</h3>
+                <p>Intel Core i5 12400F, NVIDIA RTX 4060, 32GB DDR4 RAM, 1TB NVMe SSD, Wi-Fi 6E, 550W PSU</p>
+                <p class="precio">$799.99</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="teclados" data-disponibilidad="disponible">
+                <img src="../assets/teclado.webp" alt="Teclado Mecánico RGB">
+                <h3>Teclado Mecánico RGB</h3>
+                <p>Switches mecánicos, retroiluminación RGB, diseño ergonómico</p>
+                <p class="precio">$99.99</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="mouse" data-disponibilidad="no-disponible">
+                <img src="../assets/Mouse_VSG.webp" alt="Mouse Gamer">
+                <h3>Mouse Gamer</h3>
+                <p>Sensor óptico de alta precisión, iluminación RGB, 6 botones programables</p>
+                <p class="precio">$49.99</p>
+                <button class="agregar-carrito" disabled>Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="pc-gamer" data-disponibilidad="disponible">
+                <img src="../assets/pcgamer1.jpg" alt="IPASON Gaming Desktop">
+                <h3>IPASON Gaming Desktop</h3>
+                <p>AMD Ryzen 5 5600G, 16GB DDR4 RAM, 1TB NVMe SSD, Wi-Fi, 550W PSU</p>
+                <p class="precio">$429.00</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="pc-gamer" data-disponibilidad="no-disponible">
+                <img src="../assets/ghost lvl4.webp" alt="YAWYORE Gaming PC">
+                <h3>YAWYORE Gaming PC</h3>
+                <p>AMD Ryzen 5 5600GT, 16GB DDR4 RAM, 1TB NVMe SSD, Wi-Fi, 550W PSU</p>
+                <p class="precio">$419.99</p>
+                <button class="agregar-carrito" disabled>Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="pc-gamer" data-disponibilidad="disponible">
+                <img src="../assets/ghost lvl5.webp" alt="Phantom Gaming PC">
+                <h3>Phantom Gaming PC</h3>
+                <p>Intel Core i7 12700K, NVIDIA RTX 4070, 32GB DDR5 RAM, 2TB NVMe SSD, Wi-Fi 6E, 750W PSU</p>
+                <p class="precio">$999.99</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="pc-gamer" data-disponibilidad="disponible">
+                <img src="../assets/ghost lvl6.webp" alt="Specter Gaming PC">
+                <h3>Specter Gaming PC</h3>
+                <p>AMD Ryzen 9 7900X, NVIDIA RTX 4080, 64GB DDR5 RAM, 2TB NVMe SSD, Wi-Fi 6E, 850W PSU</p>
+                <p class="precio">$1299.99</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="pc-gamer" data-disponibilidad="no-disponible">
+                <img src="../assets/ghostlv5.webp" alt="Shadow Gaming PC">
+                <h3>Shadow Gaming PC</h3>
+                <p>Intel Core i5 11400F, NVIDIA GTX 1660 Super, 16GB DDR4 RAM, 512GB SSD, Wi-Fi, 500W PSU</p>
+                <p class="precio">$699.99</p>
+                <button class="agregar-carrito" disabled>Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="pc-gamer" data-disponibilidad="disponible">
+                <img src="../assets/pc gamer3.jpg" alt="Skytech Nebula">
+                <h3>Skytech Nebula</h3>
+                <p>AMD Ryzen 9 5950X, NVIDIA RTX 4090, 64GB DDR4 RAM, 4TB NVMe SSD, Wi-Fi 6E, 1000W PSU</p>
+                <p class="precio">$1499.99</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="pc-gamer" data-disponibilidad="disponible">
+                <img src="../assets/pcgamer.jpg" alt="Ultimate Gaming PC">
+                <h3>Ultimate Gaming PC</h3>
+                <p>Intel Core i9 13900K, NVIDIA RTX 4090, 128GB DDR5 RAM, 4TB NVMe SSD, Wi-Fi 6E, 1200W PSU</p>
+                <p class="precio">$1899.99</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+            <div class="producto" data-tipo="pc-gamer" data-disponibilidad="disponible">
+                <img src="../assets/soap lvl1.webp" alt="Soap Gaming PC">
+                <h3>Soap Gaming PC</h3>
+                <p>AMD Ryzen 5 3600, NVIDIA GTX 1650, 16GB DDR4 RAM, 1TB HDD, Wi-Fi, 450W PSU</p>
+                <p class="precio">$599.99</p>
+                <button class="agregar-carrito">Agregar al carrito</button>
+            </div>
+        </section>
+    </main>
+    <script src="../js/carrito.js"></script>
+</body>
+</html>

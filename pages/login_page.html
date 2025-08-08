@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+</head>
+<header>
+    <div class="logo">
+        <img src="../assets/logo.png" alt="Logo">
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="pre-ensamblado.html">Pre-ensamble</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="custom-pc.html">Custom PC</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="login_page.html">Login</a></li>
+        </ul>
+    </nav>
+    <div class="cart">🛒</div>
+</header>
+<body>
+    <main class="flex justify-center items-center min-h-screen bg-gradient-to-r from-black to-orange-600 text-white">
+        <div class="bg-white text-black rounded-lg shadow-lg p-8 max-w-md w-full">
+            <h1 class="text-2xl font-bold text-center mb-6">Iniciar Sesión</h1>
+            <form action="index.html" method="get">
+                <div class="mb-4">
+                    <label for="email" class="block text-sm font-bold mb-2">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" placeholder="ejemplo@correo.com" required>
+                </div>
+                <div class="mb-4">
+                    <label for="password" class="block text-sm font-bold mb-2">Contraseña</label>
+                    <input type="password" id="password" name="password" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" placeholder="********" required>
+                </div>
+                <div class="flex items-center justify-between mb-4">
+                    <label class="flex items-center">
+                        <input type="checkbox" class="form-checkbox text-orange-500">
+                        <span class="ml-2 text-sm">Recuérdame</span>
+                    </label>
+                    <a href="#" class="text-sm text-orange-500 hover:underline">¿Olvidaste tu contraseña?</a>
+                </div>
+                <button type="submit" class="w-full bg-orange-500 text-white py-2 rounded-lg hover:bg-orange-600 transition">Iniciar Sesión</button>
+            </form>
+            <p class="text-center text-sm mt-4">
+                ¿No tienes una cuenta? <a href="registro.html" class="text-orange-500 hover:underline">Regístrate</a>
+            </p>
+        </div>
+    </main>
+
+    <footer class="text-center py-4 bg-black text-white">
+        <p>Envío gratis en República Dominicana | 12 meses de garantía</p>
+        <p>WhatsApp: +1 (617) 224-2477</p>
+    </footer>
+
+    <script>
+        document.querySelector("form").addEventListener("submit", function(event) {
+            event.preventDefault(); // Evita el envío del formulario por defecto
+
+            const email = document.getElementById("email").value;
+            const password = document.getElementById("password").value;
+
+            // Validar usuario desde localStorage
+            const usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+            const usuarioValido = usuarios.find(user => user.email === email && user.password === password);
+
+            if (usuarioValido) {
+                window.location.href = "index.html"; 
+            } else {
+                alert("Credenciales incorrectas. Inténtalo de nuevo.");
+            }
+        });
+    </script>
+    <script src="auth.js"></script>
+</body>
+</html>

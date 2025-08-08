@@ -1,0 +1,164 @@
+/* Estilos Generales */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: white;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #1a1a1a;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+.logo img {
+    width: 100px; /* Reduce el tamaño del logo */
+    height: auto;
+}
+
+nav a:hover {
+    color: #ff5722;
+}
+
+/* aqui :d*/
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff;
+    color: #000;
+}
+
+.header {
+    background-color: #000;
+    padding: 15px 0;
+    color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart {
+    font-size: 20px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    font-size: 30px;
+    margin: 40px 0 20px;
+    color: orange;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+.ensambles-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+}
+
+.ensamble-card {
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.nivel {
+    font-size: 18px;
+    background-color: #000;
+    color: orange;
+    padding: 8px;
+    margin: 0;
+    font-weight: 800;
+}
+
+.subtitulo {
+    margin: 8px 0 15px;
+    font-weight: 600;
+}
+
+.imagen-pc {
+    height: 200px;
+    background-color: #eee;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-style: italic;
+    font-size: 14px;
+    /* Aquí puedes poner una imagen luego con background-image */
+}
+
+.caracteristicas {
+    list-style: none;
+    text-align: left;
+    padding: 0;
+    margin: 0 0 15px;
+}
+
+.caracteristicas li {
+    font-size: 14px;
+    margin-bottom: 6px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.caracteristicas li::before {
+    content: '🟧';
+    position: absolute;
+    left: 0;
+}
+
+.precio {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.boton {
+    background-color: #000;
+    color: #fff;
+    border: 2px solid orange;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: orange;
+    color: #000;
+}
+
